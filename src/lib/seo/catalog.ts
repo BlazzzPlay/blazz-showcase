@@ -22,9 +22,9 @@ export const seoCatalog: Record<string, SeoPageConfig> = {
     cityMention: 'Santiago',
   },
   '/portfolio': {
-    title: 'Portfolio SaaS y EdTech en Chile',
+    title: 'Proyectos web para colegios en Chile',
     description:
-      'Revisá casos de proyectos SaaS y EdTech construidos en Chile, con enfoque en producto, performance y mejoras concretas para cada cliente.',
+      'Conoce proyectos web para colegios en Chile: un sitio que actualiza el equipo escolar, una plataforma de evaluación curricular y un panel de consultas.',
     image: '/projects/project1.webp',
     indexable: true,
     intent: 'portfolio-credibilidad-cl',
@@ -32,9 +32,9 @@ export const seoCatalog: Record<string, SeoPageConfig> = {
     cityMention: 'Santiago',
   },
   '/contacto': {
-    title: 'Contacto proyecto digital en Chile',
+    title: 'Contacto para proyectos educativos',
     description:
-      'Contactá a Fabian Mendoza para planificar tu próximo proyecto digital en Chile: definición técnica, roadmap y ejecución de punta a punta.',
+      'Cuéntame qué necesita tu colegio en Chile. Usa el formulario de contacto o escríbeme por correo sobre el proyecto educativo que tienes en mente.',
     image: '/projects/project1.webp',
     indexable: true,
     intent: 'contacto-conversion-cl',
